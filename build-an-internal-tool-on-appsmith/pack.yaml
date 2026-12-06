@@ -1,0 +1,43 @@
+name: build-an-internal-tool-on-appsmith
+version: 1.0.0
+category: enterprise
+summary: "Build an internal tool on self-hosted Appsmith CE wired to our multi-tenant CRUD API (list, create, export)"
+needs: {env: [], tools: [python3, docker]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: untested
+public_candidate: true
+level: L0
+verification: L0
+level_note: "config/glue checks pass locally (not recorded as outcome verification); the upstream boot (code/boot_check.sh or install.sh) has not been run here (docker daemon not running on the author Mac)"
+outcome_id: internal-tool
+outcome: "Ops staff get a CRUD screen (table + form + export) over our data without us writing a frontend."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3, docker"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "compose-glue-lints; linter-rejects-bad-compose; boot-script-parses; backend-contract (+ rubric: manual boot evidence)"
+evidence: "none yet"
+reliability: "0/0"
+cost: "not measured"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Docker Engine 24+ with compose v2 for the boot"
+upstream:
+  - {repo: "https://github.com/appsmithorg/appsmith", license: "Apache-2.0", version: "v2.7.3"}
+  - {repo: "https://github.com/ToolJet/ToolJet", license: "AGPL-3.0", version: "v4.0.9-lts", license_flag: "copyleft-network"}
+  - {repo: "https://github.com/refinedev/refine", license: "MIT", version: "@refinedev/core@5.0.12"}
+  - {repo: "https://github.com/marmelab/react-admin", license: "MIT", version: "v5.15.7"}
+routes:
+  - id: appsmith-docker
+    cost: local
+    run: "bash code/boot_check.sh"
+    needs: {tools: [docker], env: []}
+    note: "Apache-2.0, self-hosted; needs a .env next to the compose with the pack's needs.env names filled from the vault"
+  - id: refine-code-first
+    cost: local
+    run: "npm create refine-app@latest"
+    needs: {tools: [node], env: []}
+    note: "MIT"
+paid_required: false
+own_route: appsmith-docker
+authored_by: agent:content

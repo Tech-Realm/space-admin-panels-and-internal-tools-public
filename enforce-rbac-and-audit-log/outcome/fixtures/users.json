@@ -1,0 +1,2 @@
+{"users": [{"name": "ana-editor", "tenant": "acme", "role": "editor"}, {"name": "vic-viewer", "tenant": "acme", "role": "viewer"},
+           {"name": "tia-admin", "tenant": "acme", "role": "admin"}, {"name": "zed-admin", "tenant": "globex", "role": "admin"}]}

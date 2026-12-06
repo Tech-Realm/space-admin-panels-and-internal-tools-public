@@ -1,0 +1,7 @@
+refs:
+  - {url: "https://www.keycloak.org/server/containers", rights: "public docs, referenced"}
+  - {url: "https://openid.net/specs/openid-connect-discovery-1_0.html", rights: "public docs, referenced"}
+  - {url: "https://docs.goauthentik.io/", rights: "public docs, referenced"}
+  - {url: "https://github.com/keycloak/keycloak", rights: "upstream Apache-2.0, referenced not copied"}
+  - {url: "https://github.com/goauthentik/authentik", rights: "upstream NOASSERTION, referenced not copied"}
+  - {url: "https://github.com/nextauthjs/next-auth", rights: "upstream ISC, referenced not copied"}

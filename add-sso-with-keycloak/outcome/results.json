@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.51
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:10:35",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_7459f74a61",
+        "secs": 0.36
+      },
+      {
+        "at": "2026-12-04T17:55:58",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_a0c70796f1",
+        "secs": 0.44
+      },
+      {
+        "at": "2026-12-04T17:55:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_28d2b84c3e",
+        "secs": 0.5
+      },
+      {
+        "at": "2026-12-04T17:55:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_e643ae59a4",
+        "secs": 0.52
+      },
+      {
+        "at": "2026-12-04T18:07:49",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_49d885b746",
+        "secs": 0.71
+      },
+      {
+        "at": "2026-12-04T18:07:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_d089b71967",
+        "secs": 0.8
+      },
+      {
+        "at": "2026-12-04T18:07:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_7c4eb82fce",
+        "secs": 0.47
+      },
+      {
+        "at": "2026-12-06T14:49:54",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "keycloak-docker",
+        "run": "r_9d272f4666",
+        "secs": 0.24
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 5,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "keycloak-docker",
+    "run": "r_9d272f4666",
+    "secs": 0.24,
+    "total": 5
+  }
+}

@@ -1,0 +1,9 @@
+id: admin-panels-and-internal-tools-public
+title: "Admin panels & internal tools (RBAC, audit, multi-tenant, SSO) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the admin-panels-and-internal-tools space: 4 complete public packs."
+license: MIT
+env: [KC_ADMIN_PASSWORD, KC_PG_PASSWORD]

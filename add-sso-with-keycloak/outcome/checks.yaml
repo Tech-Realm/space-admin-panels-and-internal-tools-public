@@ -1,0 +1,21 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: compose-glue-lints
+    run: "python3 code/compose_lint.py code/docker-compose.yml --require-service keycloak db"
+    expect_regex: "RESULT OK"
+  - name: linter-rejects-bad-compose
+    run: "python3 code/compose_lint.py outcome/fixtures/bad-compose.yml"
+    expect_exit: 1
+    expect_regex: "not pinned"
+  - name: boot-script-parses
+    run: "bash -n code/boot_check.sh && echo ok"
+    expect_stdout: "ok"
+  - name: oidc-discovery-good
+    run: "python3 code/oidc_check.py outcome/fixtures/oidc-good.json --issuer https://sso.example.test/realms/internal"
+    expect_regex: "RESULT OK"
+  - name: oidc-discovery-bad-rejected
+    run: "python3 code/oidc_check.py outcome/fixtures/oidc-bad.json"
+    expect_exit: 1
+    expect_regex: "no PKCE S256"
+rubric:
+  - "Keycloak booted; a test app logged in via OIDC code+PKCE; oidc_check passed against the live discovery URL"

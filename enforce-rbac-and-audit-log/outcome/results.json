@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.7
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:27:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_ddeae7b549",
+        "secs": 0.71
+      },
+      {
+        "at": "2026-12-04T10:10:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_40fda8e741",
+        "secs": 0.64
+      },
+      {
+        "at": "2026-12-04T17:55:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_e69ca5d05b",
+        "secs": 0.33
+      },
+      {
+        "at": "2026-12-04T17:56:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_363fb2837d",
+        "secs": 0.74
+      },
+      {
+        "at": "2026-12-04T17:56:00",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_d8238266b6",
+        "secs": 0.79
+      },
+      {
+        "at": "2026-12-04T18:07:50",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_834cfd8d65",
+        "secs": 0.9
+      },
+      {
+        "at": "2026-12-04T18:07:51",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_f01e8f8289",
+        "secs": 0.81
+      },
+      {
+        "at": "2026-12-04T18:07:52",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_8598e9b303",
+        "secs": 0.77
+      },
+      {
+        "at": "2026-12-06T14:49:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-sqlite",
+        "run": "r_06120a9727",
+        "secs": 0.61
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "stdlib-sqlite",
+    "run": "r_06120a9727",
+    "secs": 0.61,
+    "total": 1
+  }
+}

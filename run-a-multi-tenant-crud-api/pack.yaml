@@ -1,0 +1,31 @@
+name: run-a-multi-tenant-crud-api
+version: 1.0.0
+category: enterprise
+summary: "Run a multi-tenant JSON CRUD API (create, list, get, CSV export) where tenant isolation is enforced server-side"
+needs: {env: [], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: multi-tenant-crud
+outcome: "Each tenant creates records, sees them in a list and exports them, and can never see another tenant's rows."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "tenant-isolation-crud-export"
+evidence: "outcome/results.json (run r_2ba9df57ec, route stdlib-http, 2026-12-04; 1 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.73s local compute per run, API $0 (free route stdlib-http)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+routes:
+  - id: stdlib-http
+    cost: local
+    run: "python3 code/admin.py --db admin.db serve --port 8765"
+    needs: {tools: [python3], env: []}
+paid_required: false
+own_route: stdlib-http
+authored_by: agent:content

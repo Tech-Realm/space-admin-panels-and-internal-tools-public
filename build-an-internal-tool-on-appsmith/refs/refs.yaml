@@ -1,0 +1,8 @@
+refs:
+  - {url: "https://docs.appsmith.com/getting-started/setup/installation-guides/docker", rights: "public docs, referenced"}
+  - {url: "https://refine.dev/docs/", rights: "public docs, referenced"}
+  - {url: "https://marmelab.com/react-admin/", rights: "public docs, referenced"}
+  - {url: "https://github.com/appsmithorg/appsmith", rights: "upstream Apache-2.0, referenced not copied"}
+  - {url: "https://github.com/ToolJet/ToolJet", rights: "upstream AGPL-3.0, referenced not copied"}
+  - {url: "https://github.com/refinedev/refine", rights: "upstream MIT, referenced not copied"}
+  - {url: "https://github.com/marmelab/react-admin", rights: "upstream MIT, referenced not copied"}

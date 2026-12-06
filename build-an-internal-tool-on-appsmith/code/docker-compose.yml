@@ -1,0 +1,17 @@
+# Appsmith CE (Apache-2.0). Points at our admin.py CRUD API (or any REST/DB). Our glue only.
+services:
+  appsmith:
+    image: appsmith/appsmith-ce:v2.7.3
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8083:80"
+    volumes:
+      - stacks:/appsmith-stacks
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost/api/v1/health"]
+      interval: 15s
+      retries: 40
+volumes:
+  stacks:

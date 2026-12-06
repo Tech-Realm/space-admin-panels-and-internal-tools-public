@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.92
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:27:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_2ba9df57ec",
+        "secs": 0.73
+      },
+      {
+        "at": "2026-12-04T10:10:36",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_4ba665d4be",
+        "secs": 0.62
+      },
+      {
+        "at": "2026-12-04T17:56:01",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_f38e4e9389",
+        "secs": 0.89
+      },
+      {
+        "at": "2026-12-04T17:56:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_dbc3b3a014",
+        "secs": 1.35
+      },
+      {
+        "at": "2026-12-04T17:56:03",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_3066c483cb",
+        "secs": 1.17
+      },
+      {
+        "at": "2026-12-04T18:07:51",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_b920c53a42",
+        "secs": 0.75
+      },
+      {
+        "at": "2026-12-04T18:07:52",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_595dff6e3b",
+        "secs": 0.91
+      },
+      {
+        "at": "2026-12-04T18:07:54",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_459ccd7cd6",
+        "secs": 1.27
+      },
+      {
+        "at": "2026-12-06T14:49:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib-http",
+        "run": "r_430daa52df",
+        "secs": 0.63
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 1,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "stdlib-http",
+    "run": "r_430daa52df",
+    "secs": 0.63,
+    "total": 1
+  }
+}

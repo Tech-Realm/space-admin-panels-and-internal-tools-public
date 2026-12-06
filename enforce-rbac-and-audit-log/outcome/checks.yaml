@@ -1,0 +1,5 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: rbac-audit-selftest
+    run: "mkdir -p outcome/out && python3 code/admin.py --db outcome/out/a.db --fixtures outcome/fixtures selftest"
+    expect_regex: "tamper_detected_at=2"
